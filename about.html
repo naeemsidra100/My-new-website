@@ -1,0 +1,113 @@
+HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impressive Page</title>
+  <style>
+    /* ===== Reset & Body Styling ===== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background-color: #f9f9f9;
+      line-height: 1.6;
+    }
+
+    /* ===== Header & Menu ===== */
+    header {
+      background-color: #333;
+      padding: 15px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 8px 15px;
+      border-radius: 5px;
+      transition: all 0.3s ease;
+    }
+    nav ul li a:hover {
+      background: #ff5722;
+      color: #fff;
+    }
+
+    /* ===== Sections Styling ===== */
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+    #about { background-color: #e0f7fa; }
+    #skills { background-color: #fff3e0; }
+    #education { background-color: #e8f5e9; }
+
+    section h2 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    section p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: auto;
+      color: #555;
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== Header & Menu ===== -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Sections ===== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>Hello! My name is Sidra Naeem. Welcome to my website! I am passionate about learning, exploring new ideas, and sharing knowledge with others. This website is a space where I share interesting facts, educational content, and useful information from different areas such as science, world events, culture, and more. My goal is to make learning fun and accessible for everyone. Thank you for visiting, and I hope you enjoy exploring my website!</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p>HTML<br>CSS<br>javasript<br>painting<br>cooking<br>gaming<br></p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p>Matric(Science)<br>FSc(General science)<br>BSc(double Math)<br>MSc(Mathematics) </p>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    &copy; 2026 Sidra Naeem | All Rights Reserved
+  </footer>
+
+</body>
+</html>
